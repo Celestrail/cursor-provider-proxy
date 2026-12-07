@@ -1,0 +1,7 @@
+__pycache__
+*.log
+*-state.json
+*cooldown*
+*usage-limit*
+probe_oc.json
+*.sha256
